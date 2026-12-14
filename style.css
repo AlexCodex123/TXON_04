@@ -1,0 +1,24 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "Segoe UI", system-ui, sans-serif; background: #f5f6f7; color: #1d2a2e; }
+.top { background: #fff; padding: 1.2rem 1.5rem; border-bottom: 1px solid #e3e6e8; position: sticky; top: 0; z-index: 5; }
+.top h1 { margin-bottom: .8rem; }
+.controls { display: flex; gap: .6rem; flex-wrap: wrap; }
+.controls input { flex: 1; min-width: 200px; }
+input, select { padding: .6rem; border: 1px solid #c4cdd0; border-radius: 6px; font: inherit; }
+.categories { display: flex; gap: .5rem; flex-wrap: wrap; margin-top: .8rem; }
+.categories button { padding: .4rem .9rem; border: 1px solid #0f6b6b; background: #fff; color: #0f6b6b; border-radius: 20px; font: inherit; cursor: pointer; }
+.categories button.active { background: #0f6b6b; color: #fff; }
+main { max-width: 1100px; margin: 0 auto; padding: 1.5rem; }
+.result-count { color: #5b6b70; margin-bottom: 1rem; }
+.grid { display: flex; flex-wrap: wrap; gap: 1rem; }
+.card { flex: 1 1 220px; max-width: 100%; background: #fff; border: 1px solid #e3e6e8; border-radius: 8px; padding: 1.2rem; display: flex; flex-direction: column; gap: .5rem; cursor: pointer; }
+.card:hover { border-color: #0f6b6b; }
+.card .thumb { height: 110px; border-radius: 6px; background: #dcebea; display: grid; place-items: center; font-size: 2rem; font-weight: 700; color: #0f6b6b; }
+.tag { color: #5b6b70; font-size: .9rem; }
+.price { font-weight: 700; font-size: 1.1rem; }
+.empty { padding: 2rem; text-align: center; color: #5b6b70; width: 100%; }
+.modal { position: fixed; inset: 0; background: rgba(0,0,0,.5); display: flex; justify-content: center; align-items: center; padding: 1rem; z-index: 20; }
+.modal.hidden { display: none; }
+.modal-box { background: #fff; width: 100%; max-width: 420px; padding: 1.5rem; border-radius: 10px; position: relative; display: flex; flex-direction: column; gap: .6rem; }
+.modal-close { position: absolute; top: .6rem; right: .8rem; border: none; background: none; font-size: 1.6rem; cursor: pointer; }
+@media (max-width: 600px) { .card { flex-basis: 100%; } }
